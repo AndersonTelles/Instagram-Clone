@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./output.css">
+  <title>Instagram Clone</title>
+</head>
+
+<body class="bg-gray-50">
+
+  <main class="container mx-auto">
+    <div class="grid md:grid-cols-2 place-items-center min-h-[80vh]">
+
+      <!-- Imagem lateral (some no mobile) -->
+      <div class="hidden md:block max-w-[550px]">
+        <img src="./img/landing-2x.png" alt="Instagram Preview">
+      </div>
+
+      <!-- Formulário -->
+      <form class="grid gap-3 w-72 place-items-center">
+
+        <!-- Logo -->
+        <div class="w-44 mb-6">
+          <img src="./img/insta-logo.png" alt="Instagram">
+        </div>
+
+        <!-- Inputs -->
+        <input class="bg-slate-50 h-10 w-full pl-3 border border-gray-300 rounded text-xs outline-none focus:border-gray-400 focus:ring-1 focus:ring-gray-400"" placeholder=" Telefone, nome de usuário ou email" type="text">
+        <input class="bg-slate-50 h-10 w-full pl-3 border border-gray-300 rounded text-xs outline-none focus:border-gray-400 focus:ring-1 focus:ring-gray-400"" placeholder=" Senha" type="password">
+
+        <!-- Botão -->
+        <button class="bg-blue-600 w-full py-2 rounded-lg text-sm font-bold text-white mt-2">Entrar</button>
+
+        <!-- Divisor OU -->
+        <div class="grid grid-cols-[1fr_auto_1fr] items-center w-full my-4 text-xs text-slate-500 font-semibold">
+          <div class="border-t border-gray-300"></div>
+          <span class="px-2">OU</span>
+          <div class="border-t border-gray-300"></div>
+        </div>
+
+        <!-- Login Facebook -->
+        <div class="grid grid-cols-[20px_auto] gap-2 items-center">
+          <img src="./img/facebook-icon.svg" width="20" alt="Facebook">
+          <a class="text-blue-600 font-semibold" href="#">Entrar com o Facebook</a>
+        </div>
+
+        <!-- Esqueceu senha -->
+        <p class="text-sm text-black font-semibold mt-2">Esqueceu a senha?</p>
+
+        <!-- Cadastre-se -->
+        <p class="text-sm mt-6">Não tem uma conta?
+          <a class="text-blue-700 font-semibold" href="#">Cadastre-se</a>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="container mx-auto">
+    <div class="grid place-items-center gap-6 text-xs text-gray-500 py-6">
+
+      <!-- Links principais -->
+      <ul class="flex flex-wrap gap-3 justify-center text-center">
+        <li>Meta</li>
+        <li>Sobre</li>
+        <li>Blog</li>
+        <li>Carreiras</li>
+        <li>Ajuda</li>
+        <li>API</li>
+        <li>Privacidade</li>
+        <li>Termos</li>
+        <li>Localizações</li>
+        <li>Instagram Lite</li>
+        <li>Meta AI</li>
+        <li>Artigos da Meta AI</li>
+        <li>Threads</li>
+        <li>Upload de contatos e não usuários</li>
+        <li>Meta Verified</li>
+      </ul>
+
+      <!-- Idioma e copyright -->
+      <ul class="flex gap-6 flex-wrap justify-center">
+        <li>Português (Brasil)</li>
+        <li>© 2025 Instagram from Meta</li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+
+</html>
